@@ -10,6 +10,7 @@ Welcome to the Study wiki!
 |Neural Network Projects with Python|Book|Underway||
 
 
+
 ## Python
 |Title|Category|Status|Summary|
 |------|---|----|---|
