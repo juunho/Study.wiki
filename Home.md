@@ -1,7 +1,5 @@
 Welcome to the Study wiki!
 
-# Study Repository
-
 ## ML & DL
 |Title|Category|Status|Summary|
 |------|---|----|---|
