@@ -1,6 +1,6 @@
 Welcome to the Study wiki!
 
-## ML & DL
+## [[ML & DL]]
 |Title|Category|Status|Summary|
 |------|---|----|---|
 |파이썬 머신러닝 완벽 가이드|Book & Leacture|Completed|머신러닝 이론 및 실습|
